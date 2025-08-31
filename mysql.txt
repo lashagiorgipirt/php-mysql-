@@ -1,0 +1,17 @@
+CREATE DATABASE school;
+USE school;
+
+CREATE TABLE students (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    id_number VARCHAR(20) NOT NULL,
+    name VARCHAR(50) NOT NULL,
+    surname VARCHAR(50) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    date_of_birth DATE NOT NULL
+);
+
+INSERT INTO students (id_number, name, surname, email, date_of_birth)
+VALUES 
+('S001', 'Lasha', 'Giorgi', 'lasha@example.com', '2000-05-14'),
+('S002', 'Nino', 'Beridze', 'nino@example.com', '1999-12-02');
+
